@@ -19,15 +19,15 @@ I am also a Research Affiliate at the [University of Passau](https://www.wiwi.un
 
 ## Ongoing Field Projects
 
-Adopting Technology under Climate Stress: Evidence from Randomized Soil Tests and Fertilizer Recommendations   
-With [Edward Asiedu](https://ugbs.ug.edu.gh/faculty/edward-asiedu), [Michael Grimm](https://sites.google.com/view/mgrimm/start), [Jann Lay](https://www.giga-hamburg.de/en/the-giga/team/lay-jann), and [Christina Petrik](https://www.wiwi.uni-passau.de/en/development-economics/team/research-associates/christina-petrik), [AEA RCT Registry.](https://doi.org/10.1257/rct.17764-1.0.)
+Adopting Technology under Climate Stress: Evidence from Randomized Soil Tests and Fertilizer Recommendations, [AEA RCT Registry.](https://doi.org/10.1257/rct.17764-1.0.)
+With [Edward Asiedu](https://ugbs.ug.edu.gh/faculty/edward-asiedu), [Michael Grimm](https://sites.google.com/view/mgrimm/start), [Jann Lay](https://www.giga-hamburg.de/en/the-giga/team/lay-jann), and [Christina Petrik](https://www.wiwi.uni-passau.de/en/development-economics/team/research-associates/christina-petrik). 
 
 Parched Prospects: Assessing Farmers’ Climate Adaptation Strategies in the Wake of a Drought in Northern Ghana  
 With [Christina Petrik](https://www.wiwi.uni-passau.de/en/development-economics/team/research-associates/christina-petrik), [Edward Asiedu](https://ugbs.ug.edu.gh/faculty/edward-asiedu), and [Jann Lay](https://www.giga-hamburg.de/en/the-giga/team/lay-jann)
 
 
 ## Working Paper
-[Jenny C. Aker](https://sites.tufts.edu/jennyaker/), [Josué Awonon](https://awonon.github.io/), [Michael Grimm](https://sites.google.com/view/mgrimm/start), and [Christina Petrik](https://www.wiwi.uni-passau.de/en/development-economics/team/research-associates/christina-petrik), and Olivia Wirth (2026).
+[Jenny C. Aker](https://sites.tufts.edu/jennyaker/), [Josué Awonon](https://awonon.github.io/), [Michael Grimm](https://sites.google.com/view/mgrimm/start), [Christina Petrik](https://www.wiwi.uni-passau.de/en/development-economics/team/research-associates/christina-petrik), and Olivia Wirth (2026).
 [If You Build It, Will They Come? Incentivizing the Adoption of Digital Financial Services in Niger](https://hal.science/hal-05877105v1). *Ferdi*, Document de travail No. P387. Under review.
 
 [Marina Dodlova](https://dodlova.com/), [Krisztina Kis-Katos](https://www.uni-goettingen.de/de/krisztina+kis-katos/545784.html), [Anna Kochanova](https://www.annakochanova.com/), and Olivia Wirth (2023).
